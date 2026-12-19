@@ -1,0 +1,17 @@
+[package]
+name = "christmas-tree"
+version = "1.0.0"
+edition = "2021"
+license = "0BSD"
+description = "A looping, hand-built ASCII Christmas tree with an original music-box waltz."
+
+[[bin]]
+name = "ChristmasTree"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
